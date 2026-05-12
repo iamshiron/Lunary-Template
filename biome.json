@@ -3,7 +3,7 @@
 	"files": {
 		"includes": [
 			"./src/**/*.{ts,tsx,html,css}",
-			"./vite.config.ts",
+			"./*.ts",
 			"./tsconfig.json",
 			"./biome.json",
 			"./package.json",

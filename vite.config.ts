@@ -1,5 +1,7 @@
-import { defineConfig } from "vite";
+import Path from "node:path";
+
 import preact from "@preact/preset-vite";
+import { defineConfig } from "vite";
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -14,4 +16,13 @@ export default defineConfig({
 			},
 		}),
 	],
+	server: {
+		host: true,
+	},
+	resolve: {
+		alias: {
+			"@ui": Path.resolve(__dirname, "src/ui/"),
+			"@": Path.resolve(__dirname, "src/"),
+		},
+	},
 });
